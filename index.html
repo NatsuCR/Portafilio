@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Carlos Andrés Jara Villalobos — Software Engineer</title>
+  <meta name="description" content="Portfolio of Carlos Andrés Jara Villalobos — Junior Software Engineer." />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="avatar">CJ</div>
+      <div>
+        <h1>Carlos Andrés Jara Villalobos</h1>
+        <p class="lead">Software Engineering Student • Junior Developer</p>
+      </div>
+    </header>
+
+    <div class="grid">
+      <main>
+        <section class="card">
+          <h2>About</h2>
+          <p class="muted">Software Engineering student at UTN from San Carlos, Costa Rica. Passionate about backend, frontend and database systems.</p>
+
+          <h3>Projects</h3>
+          <div id="projects" class="projects"></div>
+
+          <h3>Skills</h3>
+          <div id="skills" class="chips"></div>
+        </section>
+      </main>
+
+      <aside>
+        <div class="card">
+<h3>Contact</h3>
+    <p><i class="fa-solid fa-phone"></i> <strong>Phone:</strong> +506 8987 2622</p>
+    <p><i class="fa-solid fa-envelope"></i> <strong>Email:</strong> Jaravillaloboscarlos531@gmail.com</p>
+    <p><i class="fa-brands fa-github"></i> <strong>GitHub:</strong> 
+      <a href="https://github.com/NatsuCR" target="_blank">github.com/NatsuCR</a>
+    </p>
+    <p><i class="fa-brands fa-linkedin"></i> <strong>LinkedIn:</strong> 
+      <a href="https://www.linkedin.com/in/carlosjaravillalobos/?skipRedirect=true" target="_blank">
+        linkedin.com/in/carlosjaravillalobos
+      </a>
+    </p>
+  </div>
+
+  <div class="card">
+    <h3>Send Me a Message</h3>
+    <form class="contact-form">
+      <label>Email</label>
+      <input type="email" placeholder="Your email" required>
+
+      <label>Subject</label>
+      <input type="text" placeholder="Subject" required>
+
+      <label>Message</label>
+      <textarea placeholder="Write your message here..." rows="4" required></textarea>
+
+      <button type="submit">Send Message</button>
+    </form>
+  </div>
+      </aside>
+      
+
+    <footer>
+      <p>© 2026 Carlos Andrés Jara Villalobos</p>
+    </footer>
+
+
+  
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+
+  
+
+<script>
+  (function(){
+    emailjs.init("rTka80-iX9HOjjiwF");
+  })();
+</script>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
